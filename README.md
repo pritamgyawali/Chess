@@ -123,7 +123,7 @@ Design choices:
 
 ## Documentation
 
-- [chess engine logic.md](chess%20engine%20logic.md): a language-agnostic specification of the whole engine, with pseudocode, reference node counts and 17 test cases. Use it to implement the same engine in another language.
+- [chess engine logic.md](chess_engine_logic.md): a language-agnostic specification of the whole engine, with pseudocode, reference node counts and 17 test cases. Use it to implement the same engine in another language.
 - [CHESS_COMMANDS.md](CHESS_COMMANDS.md): every move format and command, with examples.
 
 ## Bonus: Tic-Tac-Toe with a GUI
